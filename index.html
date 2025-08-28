@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wizards Team</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    /* Reset & fonts */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto', sans-serif; background: #0f0c29; color: #fff; overflow-x: hidden; }
+
+    /* Header */
+    header {
+        text-align: center;
+        padding: 80px 20px;
+        background: linear-gradient(135deg, #1f1c2c, #928dab);
+        position: relative;
+    }
+    header h1 {
+        font-size: 4em;
+        color: transparent;
+        -webkit-text-stroke: 2px #ffdd00;
+        animation: glow 2s infinite alternate;
+    }
+    header p {
+        font-size: 1.5em;
+        margin-top: 15px;
+        color: #fff;
+        text-shadow: 0 0 10px #ffdd00;
+    }
+
+    @keyframes glow {
+        0% { -webkit-text-stroke-color: #ffdd00; text-shadow: 0 0 5px #ffdd00; }
+        50% { -webkit-text-stroke-color: #ff6a00; text-shadow: 0 0 15px #ff6a00; }
+        100% { -webkit-text-stroke-color: #ffdd00; text-shadow: 0 0 25px #ffdd00; }
+    }
+
+    /* Sections */
+    section {
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 30px;
+        background: rgba(255,255,255,0.05);
+        border: 2px solid #ffdd00;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+        transition: transform 0.5s, box-shadow 0.5s;
+    }
+    section:hover {
+        transform: translateY(-15px);
+        box-shadow: 0 15px 40px rgba(255, 221, 0, 0.7);
+        border-color: #ff6a00;
+    }
+
+    section h2 {
+        font-size: 2.5em;
+        color: #ffdd00;
+        margin-bottom: 15px;
+        text-shadow: 0 0 5px #ffdd00;
+    }
+
+    section p {
+        font-size: 1.2em;
+        line-height: 1.6em;
+        color: #fff;
+    }
+
+    ul {
+        list-style: none;
+        margin-top: 15px;
+    }
+    ul li {
+        font-size: 1.2em;
+        margin-bottom: 10px;
+        padding: 10px;
+        border-left: 4px solid #ffdd00;
+        transition: transform 0.3s, color 0.3s;
+    }
+    ul li:hover {
+        transform: scale(1.05);
+        color: #ff6a00;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: linear-gradient(135deg, #1f1c2c, #928dab);
+        color: #ffdd00;
+        font-weight: bold;
+        text-shadow: 0 0 5px #ffdd00;
+    }
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>The Wizards</h1>
+    <p>Our Team Journey & Skills</p>
+</header>
+
+<section>
+    <h2>About Us</h2>
+    <p>We are a team of four friends: Albert, Mario, David, and Raul. We've been working together for 5 months and have grown stronger as a team. Our goal is to compete and achieve great results in coding challenges.</p>
+</section>
+
+<section>
+    <h2>Our Skills</h2>
+    <p>We know Python at an advanced level and are really fast at completing codes. We enjoy problem-solving and coding together.</p>
+    <ul>
+        <li>Advanced Python</li>
+        <li>Fast coding & problem-solving</li>
+        <li>Team collaboration</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Our Goals</h2>
+    <p>As The Wizards, we aim to participate in competitions and showcase our coding skills. We believe in teamwork, learning, and pushing our limits.</p>
+</section>
+
+<footer>
+    &copy; 2025 The Wizards Team
+</footer>
+
+</body>
+</html>
